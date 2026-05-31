@@ -1,0 +1,5 @@
+**/node_modules/
+**/.env
+**/.env.*
+backend/public/images/uploads/*
+!backend/public/images/uploads/.gitkeep
